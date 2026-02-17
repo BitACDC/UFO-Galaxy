@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Highscores>
+	<!-- Example of high scores -->
+	<Score>
+		<Name>Player1</Name>
+		<ScoreValue>100</ScoreValue>
+	</Score>
+	<Score>
+		<Name>Player2</Name>
+		<ScoreValue>200</ScoreValue>
+	</Score>
+</Highscores>
